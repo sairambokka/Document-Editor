@@ -1,17 +1,43 @@
-# Document-Editor
-Document-Editor
+# Document Editor
 
-**Goal:** Build a web app accessible via a public URL that can:
+A web app that helps fill in placeholders in legal documents using an AI-powered conversational interface.
 
-- Accept upload of a legal document draft (e.g., .docx)
-- Identify and distinguish between template text and dynamic placeholders
-- Enable a conversational experience to fill in those placeholders
-- Display the completed document and provide a download option
+## How It Works
 
-You're free to implement this however you think is best. The focus is on clarity, functionality, and end-to-end experience.
+1. **Upload** - Upload a .docx document containing placeholders in formats like `{{name}}`, `[NAME]`, or `<NAME>`
+2. **Chat** - The app detects all placeholders and guides you through filling them one by one with AI suggestions
+3. **Preview & Download** - See your completed document with all values filled in and download the final .docx file
 
-**Please submit (inside your application email):**
+## Setup
 
-- **A link to the hosted app**
-- **A link to your code repository**
-- **Any setup notes or test credentials, if needed**
+1. Install dependencies:
+```bash
+npm install
+```
+
+2. (Optional) Add OpenAI API key for AI suggestions:
+```bash
+cp .env.local.example .env.local
+# Edit .env.local and add your OpenAI API key
+```
+
+3. Run the development server:
+```bash
+npm run dev
+```
+
+4. Open [http://localhost:3000](http://localhost:3000)
+
+## Tech Stack
+
+- Next.js 16 (App Router)
+- TypeScript
+- Tailwind CSS
+- OpenAI API (optional, for smart suggestions)
+- Mammoth.js (for .docx parsing)
+
+## Notes
+
+- Documents are stored in memory (resets on server restart)
+- Maximum file size: 10MB
+- Supports .docx format only
