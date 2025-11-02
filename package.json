@@ -1,0 +1,40 @@
+{
+  "name": "document-editor",
+  "version": "1.0.0",
+  "description": "Document-Editor",
+  "main": "index.js",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sairambokka/Document-Editor.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/sairambokka/Document-Editor/issues"
+  },
+  "homepage": "https://github.com/sairambokka/Document-Editor#readme",
+  "dependencies": {
+    "@tailwindcss/postcss": "^4.1.16",
+    "@types/node": "^24.9.2",
+    "@types/react": "^19.2.2",
+    "autoprefixer": "^10.4.21",
+    "docx": "^9.5.1",
+    "docx-preview": "^0.3.7",
+    "mammoth": "^1.11.0",
+    "next": "^16.0.1",
+    "openai": "^6.7.0",
+    "pizzip": "^3.2.0",
+    "postcss": "^8.5.6",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "tailwindcss": "^4.1.16",
+    "typescript": "^5.9.3"
+  }
+}
